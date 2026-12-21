@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Apuntes y recursos de mis asignaturas universitarias.">
+  <title>Mis apuntes — Universidad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">A</span> Mis apuntes</a><span class="top-note">Espacio de estudio</span></header>
+  <main>
+    <section class="hero signal-hero" aria-label="Visualización animada de pulsos de estudio"><h1 class="signal-title">Finanzas y Contabilidad</h1><canvas id="study-signal" aria-label="Línea ondulada que representa las asignaturas desarrolladas"></canvas><span class="signal-caption">Señal de estudio <b id="signal-count"></b></span></section>
+    <section class="subjects" id="asignaturas"><div class="section-heading"><div><p class="eyebrow">ÍNDICE</p><h2>Mis asignaturas</h2></div><p class="section-copy">Selecciona una materia para ver sus apuntes.</p></div>
+      <div class="subject-board"><h2 class="term-title">1r Quadrimestre 2026-2027</h2><div class="subject-grid subject-carousel" tabindex="0" aria-label="Asignaturas, desplázate horizontalmente para ver más">
+        <a class="subject-card" data-status="Developed" href="asignaturas/asignatura-1.html"><span class="card-number">01</span><span class="card-icon">✳</span><h3>Financial Management: Finance</h3><ul class="topic-preview"><li>Apalancamiento y riesgo</li><li>Coste de capital</li><li>Estructura del capital</li></ul><span class="card-link">Abrir asignatura <b>↗</b></span></a>
+        <a class="subject-card" data-status="Developed" href="asignaturas/asignatura-2.html"><span class="card-number">02</span><span class="card-icon">◒</span><h3>World Economics</h3><ul class="topic-preview"><li>Razones y patrones del comercio</li><li>Modelo ricardiano</li><li>Factores específicos</li><li>Heckscher-Ohlin</li><li>Movilidad internacional</li><li>Escala y competencia imperfecta</li><li>Externalización</li><li>Política comercial I y II</li><li>Acuerdos comerciales</li></ul><span class="card-link">Abrir asignatura <b>↗</b></span></a>
+        <a class="subject-card" data-status="Developed" href="asignaturas/asignatura-3.html"><span class="card-number">03</span><span class="card-icon">✳</span><h3>Valoració d'Actius Financers</h3><ul class="topic-preview"><li>Índice pendiente de completar</li></ul><span class="card-link">Abrir asignatura <b>↗</b></span></a>
+        <a class="subject-card" data-status="Developed" href="asignaturas/asignatura-4.html"><span class="card-number">04</span><span class="card-icon">✳</span><h3>Mercats d'Actius Financers</h3><ul class="topic-preview"><li>La inversión financiera y los mercados financieros</li><li>Los mercados monetarios</li><li>Deuda pública y privada: subastas y cotizaciones</li></ul><span class="card-link">Abrir asignatura <b>↗</b></span></a>
+        <a class="subject-card" data-status="Developed" href="asignaturas/asignatura-5.html"><span class="card-number">05</span><span class="card-icon">✳</span><h3>Comptabilitat de Gestio</h3><ul class="topic-preview"><li>Índice pendiente de completar</li></ul><span class="card-link">Abrir asignatura <b>↗</b></span></a>
+        <a class="subject-card reserve-card" data-status="Virgin" href="asignaturas/asignatura-6.html"><span class="card-number">06</span><span class="card-icon">◒</span><h3>Asignatura 6</h3><p>Índice</p><span class="reserve-plus" aria-hidden="true">+</span><span class="card-link">Abrir asignatura <b>↗</b></span></a>
+      </div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">A</span> Mis apuntes</a></footer>
+<script>
+(()=>{const canvas=document.getElementById('study-signal');if(!canvas)return;const ctx=canvas.getContext('2d');const root=document.querySelector('.subject-carousel');const developed=root?root.querySelectorAll('[data-status="Developed"]').length:0;const badge=document.getElementById('signal-count');badge.textContent=developed+' '+(developed===1?'asignatura desarrollada':'asignaturas desarrolladas');let w=0,h=0,dpr=1,fronts=[],flashes=[],last=0,nextId=0;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;function resize(){const box=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);w=box.width;h=box.height;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0)}function emit(){setTimeout(()=>{if(reduced)return;const x=Math.random()*w;const amp=.55+Math.random()*1.35;for(const v of [-1,1]){const stop=Math.random()<.5;const endX=stop?x+v*(140+Math.random()*560):null;fronts.push({id:nextId++,x,v,amp,width:18+Math.random()*42,born:performance.now(),ignore:0,endX})}emit()},6000+Math.random()*2000)}for(let i=0;i<developed;i++)emit();function activity(x,t){let a=0;for(const f of fronts){const age=(t-f.born)/1000;if(age<0||age>8)continue;const d=x-f.x;let envelope=Math.exp(-(d*d)/(2*f.width*f.width))*Math.exp(-age/4)*f.amp;if(f.endX!==null){const remaining=(f.endX-f.x)*f.v;if(remaining<0)continue;envelope*=Math.min(1,remaining/(f.width*3))}a+=envelope}for(const c of flashes){const age=(t-c.time)/1000;if(age<1.2)a+=Math.exp(-((x-c.x)**2)/(2*24*24))*(1-age/1.2)}return Math.min(1,a)}function lineY(x,t){let y=h*.52+Math.sin(x*.012+t*.0007)*7+Math.sin(x*.027-t*.00045)*4;for(const f of fronts){const age=(t-f.born)/1000;if(age>8)continue;const d=x-f.x;let envelope=Math.exp(-(d*d)/(2*f.width*f.width))*Math.exp(-age/4)*f.amp;if(f.endX!==null){const remaining=(f.endX-f.x)*f.v;if(remaining<0)continue;envelope*=Math.min(1,remaining/(f.width*3))}y+=Math.sin(d*.22)*envelope*17}for(const c of flashes){const age=(t-c.time)/1000;if(age<1.2){const d=x-c.x;y+=Math.sin(d*.24-age*8)*Math.exp(-(d*d)/(2*24*24))*(1-age/1.2)*24}}return y}function draw(t){if(!last)last=t;const dt=Math.min((t-last)/1000,.05);last=t;ctx.clearRect(0,0,w,h);for(const f of fronts){f.x+=f.v*185*dt}for(let i=0;i<fronts.length;i++)for(let j=i+1;j<fronts.length;j++){const a=fronts[i],b=fronts[j];if(a.v*b.v<0&&Math.abs(a.x-b.x)<15&&t>a.ignore&&t>b.ignore){const x=(a.x+b.x)/2;a.v*=-1;b.v*=-1;for(const f of [a,b]){f.endX=Math.random()<.5?f.x+f.v*(140+Math.random()*560):null}a.ignore=b.ignore=t+650;flashes.push({x,time:t})}}fronts=fronts.filter(f=>f.x>-50&&f.x<w+50&&t-f.born<8000);flashes=flashes.filter(c=>t-c.time<1200);const calm=[188,109,78],pulse=[255,196,0];let prevX=0,prevY=lineY(0,t);for(let x=3;x<=w;x+=3){const y=lineY(x,t),a=activity((x+prevX)/2,t),rgb=calm.map((v,i)=>Math.round(v+(pulse[i]-v)*a));ctx.beginPath();ctx.moveTo(prevX,prevY);ctx.lineTo(x,y);ctx.lineWidth=3;ctx.strokeStyle=`rgba(${rgb.join(',')},.96)`;ctx.shadowColor=a>.04?'#FFC400':'#BC6D4E';ctx.shadowBlur=2+a*8;ctx.stroke();prevX=x;prevY=y}ctx.shadowBlur=0;if(!reduced)requestAnimationFrame(draw)}resize();addEventListener('resize',resize);if(reduced)draw(0);else requestAnimationFrame(draw)})();
+</script></body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
