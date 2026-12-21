@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#292929"/><style>text{font-family:Arial,sans-serif;fill:#D7D1CC}.title{font-size:24px;font-weight:bold}.head{font-size:18px;font-weight:bold}.lab{font-size:15px}.small{font-size:13px}.box{fill:#353332;stroke:#8B817D;stroke-width:2}.abund{fill:#3A3735;stroke:#FFC400;stroke-width:2}.intense{fill:#403731;stroke:#BC6D4E;stroke-width:2}.export{fill:#373A34;stroke:#FFC400;stroke-width:2}.loss{fill:#3E3331;stroke:#BC6D4E;stroke-width:2}.arrow{stroke:#8B817D;stroke-width:2.5;marker-end:url(#a)}</style>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0,10 4,0 8" fill="#8B817D"/></marker></defs>
+<text x="600" y="38" text-anchor="middle" class="title">Tutorial 4 · dotaciones, intensidad y predicción comercial</text>
+<text x="300" y="86" text-anchor="middle" class="head">Canadá–India: robots y alfombras</text><text x="900" y="86" text-anchor="middle" class="head">Europa occidental–Ucrania: salario no cualificado</text>
+<rect x="50" y="120" width="500" height="365" rx="14" class="box"/><rect x="650" y="120" width="500" height="365" rx="14" class="box"/>
+<rect x="80" y="155" width="185" height="86" rx="10" class="abund"/><text x="172" y="188" text-anchor="middle" class="lab">Canadá</text><text x="172" y="216" text-anchor="middle" class="small">Capital relativamente abundante</text>
+<rect x="335" y="155" width="185" height="86" rx="10" class="abund"/><text x="427" y="188" text-anchor="middle" class="lab">India</text><text x="427" y="216" text-anchor="middle" class="small">Trabajo relativamente abundante</text>
+<rect x="80" y="290" width="185" height="86" rx="10" class="intense"/><text x="172" y="323" text-anchor="middle" class="lab">Robots de montaje</text><text x="172" y="351" text-anchor="middle" class="small">Intensivos en capital</text>
+<rect x="335" y="290" width="185" height="86" rx="10" class="intense"/><text x="427" y="323" text-anchor="middle" class="lab">Alfombras a mano</text><text x="427" y="351" text-anchor="middle" class="small">Intensivas en trabajo</text>
+<line x1="172" y1="241" x2="172" y2="289" class="arrow"/><line x1="427" y1="241" x2="427" y2="289" class="arrow"/>
+<rect x="80" y="410" width="185" height="54" rx="10" class="export"/><text x="172" y="444" text-anchor="middle" class="lab">Canadá exporta robots</text>
+<rect x="335" y="410" width="185" height="54" rx="10" class="export"/><text x="427" y="444" text-anchor="middle" class="lab">India exporta alfombras</text>
+<line x1="172" y1="376" x2="172" y2="409" class="arrow"/><line x1="427" y1="376" x2="427" y2="409" class="arrow"/>
+<rect x="680" y="155" width="185" height="86" rx="10" class="abund"/><text x="772" y="188" text-anchor="middle" class="lab">Europa occidental</text><text x="772" y="216" text-anchor="middle" class="small">Relativamente escasa en L no cualificado</text>
+<rect x="935" y="155" width="185" height="86" rx="10" class="abund"/><text x="1027" y="188" text-anchor="middle" class="lab">Ucrania</text><text x="1027" y="216" text-anchor="middle" class="small">Relativamente abundante en L no cualificado</text>
+<rect x="680" y="290" width="185" height="86" rx="10" class="intense"/><text x="772" y="320" text-anchor="middle" class="small">Importa bienes intensivos</text><text x="772" y="344" text-anchor="middle" class="small">en trabajo no cualificado</text>
+<rect x="935" y="290" width="185" height="86" rx="10" class="intense"/><text x="1027" y="320" text-anchor="middle" class="small">Exporta bienes intensivos</text><text x="1027" y="344" text-anchor="middle" class="small">en trabajo no cualificado</text>
+<line x1="772" y1="241" x2="772" y2="289" class="arrow"/><line x1="1027" y1="241" x2="1027" y2="289" class="arrow"/>
+<rect x="680" y="410" width="185" height="54" rx="10" class="loss"/><text x="772" y="444" text-anchor="middle" class="lab">Salario real ↓</text>
+<rect x="935" y="410" width="185" height="54" rx="10" class="export"/><text x="1027" y="444" text-anchor="middle" class="lab">Salario real ↑</text>
+<line x1="772" y1="376" x2="772" y2="409" class="arrow"/><line x1="1027" y1="376" x2="1027" y2="409" class="arrow"/>
+<text x="600" y="535" text-anchor="middle" class="head">Regla Stolper–Samuelson</text>
+<text x="600" y="572" text-anchor="middle" class="lab">Al subir el precio relativo de un bien, gana en términos reales el factor que se usa intensivamente en ese bien;</text>
+<text x="600" y="598" text-anchor="middle" class="lab">el otro factor pierde. Para Ucrania/Europa, la predicción se refiere al largo plazo y al factor no cualificado.</text>
+<text x="600" y="645" text-anchor="middle" class="small">Clasificación de países e industrias: supuestos del ejercicio, no una medición independiente de dotaciones actuales.</text>
+</svg>
+

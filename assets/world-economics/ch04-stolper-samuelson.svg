@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<rect width="1000" height="650" fill="#292929"/><style>text{font-family:Arial,sans-serif;fill:#D7D1CC}.title{font-size:23px;font-weight:bold}.lab{font-size:14px}.small{font-size:12px}.axis{stroke:#8B817D;stroke-width:2}.grid{stroke:#47413E;stroke-width:1}.price{fill:#73839a}.wage{fill:#BC6D4E}.rent{fill:#FFC400}</style>
+<text x="500" y="34" text-anchor="middle" class="title">Stolper–Samuelson: efecto de magnificación</text>
+<text x="500" y="62" text-anchor="middle" class="small">Ejemplo de clase · computadoras intensivas en capital · PC +10%, PS sin cambio</text>
+<line x1="140" y1="400" x2="890" y2="400" class="axis"/><line x1="140" y1="120" x2="140" y2="580" class="axis"/>
+<line x1="140" y1="130" x2="890" y2="130" class="grid"/><line x1="140" y1="265" x2="890" y2="265" class="grid"/><line x1="140" y1="535" x2="890" y2="535" class="grid"/>
+<text x="125" y="135" text-anchor="end" class="small">+60%</text><text x="125" y="270" text-anchor="end" class="small">+30%</text><text x="125" y="405" text-anchor="end" class="small">0%</text><text x="125" y="540" text-anchor="end" class="small">−30%</text>
+<text x="60" y="350" transform="rotate(-90 60 350)" text-anchor="middle" class="lab">Cambio porcentual</text>
+<rect x="220" y="355" width="105" height="45" class="price"/><text x="272.5" y="342" text-anchor="middle" class="lab">+10%</text><text x="272.5" y="615" text-anchor="middle" class="lab">Precio de</text><text x="272.5" y="635" text-anchor="middle" class="lab">computadoras PC</text>
+<line x1="400" y1="394" x2="500" y2="406" stroke="#73839a" stroke-width="3"/><text x="450" y="382" text-anchor="middle" class="lab">0%</text><text x="450" y="615" text-anchor="middle" class="lab">Precio de</text><text x="450" y="635" text-anchor="middle" class="lab">zapatos PS</text>
+<rect x="575" y="400" width="105" height="180" class="wage"/><text x="627.5" y="600" text-anchor="middle" class="lab">−40%</text><text x="627.5" y="615" text-anchor="middle" class="lab">Salario W</text>
+<rect x="750" y="130" width="105" height="270" class="rent"/><text x="802.5" y="117" text-anchor="middle" class="lab">+60%</text><text x="802.5" y="615" text-anchor="middle" class="lab">Renta del capital R</text>
+<text x="500" y="646" text-anchor="middle" class="small">El precio del bien cambia menos que las remuneraciones de los factores.</text>
+</svg>
+

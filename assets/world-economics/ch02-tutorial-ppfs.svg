@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590">
+<rect width="1200" height="590" fill="#292929"/>
+<style>text{font-family:Arial,sans-serif;fill:#D7D1CC}.title{font-size:25px;font-weight:bold}.sub{font-size:18px;font-weight:bold}.label{font-size:14px}.small{font-size:12px}.axis{stroke:#8B817D;stroke-width:2}.grid{stroke:#47413E;stroke-width:1}.ppf{stroke:#FFC400;stroke-width:4;fill:none}.budget{stroke:#BC6D4E;stroke-width:3;stroke-dasharray:9 7;fill:none}.dot{fill:#FFC400;stroke:#F2EFEC;stroke-width:2}</style>
+<text x="600" y="38" text-anchor="middle" class="title">Tutorial 2 · Fronteras de posibilidades de producción</text>
+<text x="305" y="78" text-anchor="middle" class="sub">Australia</text><text x="895" y="78" text-anchor="middle" class="sub">Suiza</text>
+<!-- Australia chart scale x=0..54, y=0..40 -->
+<g>
+<line x1="100" y1="490" x2="540" y2="490" class="axis"/><line x1="100" y1="490" x2="100" y2="120" class="axis"/>
+<line x1="100" y1="305" x2="540" y2="305" class="grid"/><line x1="320" y1="490" x2="320" y2="120" class="grid"/>
+<text x="320" y="548" text-anchor="middle" class="label">Bicicletas (millones)</text><text x="45" y="300" transform="rotate(-90 45 300)" text-anchor="middle" class="label">Snowboards (millones)</text>
+<text x="96" y="510" text-anchor="end" class="small">0</text><text x="540" y="510" class="small">54</text><text x="80" y="124" text-anchor="end" class="small">40</text>
+<path d="M100 157 L296 490" class="ppf"/><text x="168" y="310" transform="rotate(59 168 310)" class="label" fill="#FFC400">PPF · pendiente −3/2</text>
+<!-- world price line through production B(0,36) and trade C(18,24), shown extended to 54 -->
+<path d="M100 157 L540 490" class="budget"/><text x="415" y="395" class="small" fill="#BC6D4E">Precios mundiales: Pb=2, Ps=3</text>
+<circle cx="165" cy="268" r="7" class="dot"/><text x="174" y="260" class="label">A: autarquía (8, 24)</text>
+<circle cx="100" cy="157" r="7" class="dot"/><text x="112" y="145" class="label">B: produce (0, 36)</text>
+<circle cx="247" cy="268" r="7" class="dot"/><text x="258" y="280" class="label">C: consume (18, 24)</text>
+<text x="320" y="574" text-anchor="middle" class="small">Exporta 12 snowboards · Importa 18 bicicletas</text>
+</g>
+<!-- Switzerland chart x 0..14 y 0..4 -->
+<g>
+<line x1="690" y1="490" x2="1130" y2="490" class="axis"/><line x1="690" y1="490" x2="690" y2="120" class="axis"/>
+<line x1="690" y1="305" x2="1130" y2="305" class="grid"/><line x1="910" y1="490" x2="910" y2="120" class="grid"/>
+<text x="910" y="548" text-anchor="middle" class="label">Bicicletas (millones)</text><text x="635" y="300" transform="rotate(-90 635 300)" text-anchor="middle" class="label">Snowboards (millones)</text>
+<text x="686" y="510" text-anchor="end" class="small">0</text><text x="1130" y="510" class="small">14</text><text x="672" y="124" text-anchor="end" class="small">4</text>
+<path d="M690 213 L1067 490" class="ppf"/><text x="820" y="335" transform="rotate(36 820 335)" class="label" fill="#FFC400">PPF · pendiente −1/4</text>
+<circle cx="690" cy="213" r="7" class="dot"/><text x="704" y="205" class="label">(0, 3)</text>
+<circle cx="1067" cy="490" r="7" class="dot"/><text x="1067" y="475" text-anchor="middle" class="label">(12, 0)</text>
+<text x="910" y="574" text-anchor="middle" class="small">Ventaja comparativa en bicicletas</text>
+</g>
+<line x1="70" y1="56" x2="100" y2="56" class="ppf"/><text x="108" y="61" class="small">PPF</text><line x1="180" y1="56" x2="210" y2="56" class="budget"/><text x="218" y="61" class="small">Presupuesto de consumo al precio mundial</text>
+</svg>
+

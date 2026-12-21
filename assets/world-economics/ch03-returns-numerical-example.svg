@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590">
+<rect width="1000" height="590" fill="#292929"/><style>text{font-family:Arial,sans-serif;fill:#D7D1CC}.title{font-size:24px;font-weight:bold}.label{font-size:15px}.small{font-size:13px}.axis{stroke:#8B817D;stroke-width:2}.grid{stroke:#47413E;stroke-width:1}.up{fill:#FFC400}.down{fill:#BC6D4E}.neutral{fill:#8B817D}</style>
+<text x="500" y="38" text-anchor="middle" class="title">Ejemplo de clase: PM sube 10% y PA permanece constante</text>
+<line x1="160" y1="300" x2="860" y2="300" class="axis"/>
+<line x1="160" y1="120" x2="860" y2="120" class="grid"/><line x1="160" y1="480" x2="860" y2="480" class="grid"/>
+<text x="143" y="124" text-anchor="end" class="small">+20%</text><text x="143" y="304" text-anchor="end" class="small">0%</text><text x="143" y="484" text-anchor="end" class="small">−20%</text>
+<text x="80" y="300" transform="rotate(-90 80 300)" text-anchor="middle" class="label">Cambio porcentual</text>
+<!-- 9 px per percentage point; zero y300 -->
+<rect x="220" y="210" width="95" height="90" class="neutral"/><text x="267" y="196" text-anchor="middle" class="label">+10%</text><text x="267" y="530" text-anchor="middle" class="label">Precio de</text><text x="267" y="550" text-anchor="middle" class="label">manufacturas PM</text>
+<rect x="385" y="255" width="95" height="45" class="neutral"/><text x="432" y="241" text-anchor="middle" class="label">+5%</text><text x="432" y="530" text-anchor="middle" class="label">Salario</text><text x="432" y="550" text-anchor="middle" class="label">nominal W</text>
+<rect x="550" y="142.5" width="95" height="157.5" class="up"/><text x="597" y="128" text-anchor="middle" class="label">+17,5%</text><text x="597" y="530" text-anchor="middle" class="label">Renta del</text><text x="597" y="550" text-anchor="middle" class="label">capital RK</text>
+<rect x="715" y="300" width="95" height="45" class="down"/><text x="762" y="366" text-anchor="middle" class="label">−5%</text><text x="762" y="530" text-anchor="middle" class="label">Renta de</text><text x="762" y="550" text-anchor="middle" class="label">la tierra RT</text>
+<text x="500" y="578" text-anchor="middle" class="small">Las rentas del factor específico del sector favorecido suben más; la renta del otro factor específico cae.</text>
+</svg>
+
